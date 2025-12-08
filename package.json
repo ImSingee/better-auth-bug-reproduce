@@ -30,7 +30,7 @@
     "ulid": "^3.0.1"
   },
   "devDependencies": {
-    "@better-auth/cli": "^1.4.3",
+    "@better-auth/cli": "^1.4.5",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
